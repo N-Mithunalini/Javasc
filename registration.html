@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Sign Up</h2>
+<label>Select Birth Year:</label>
+  
+
+<select id="yearDropdown"></select>
+<script>
+const dropdown = document.getElementById('yearDropdown');
+ for (let i = 2024; i >= 1900; i--) {
+  console.log(i);
+   let newOption = "<option>" + i + "</option>";
+   dropdown.innerHTML += newOption;
+}
+
+</script>
+</body>
+
+</html>

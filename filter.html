@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Price Filter</title>
+</head>
+<body>
+    <h1>Products</h1>
+    <button onclick="showAll()">Show All</button>
+    <button onclick="showCheap()">Under $50</button>
+    <button onclick="showExpensive()">Over $50</button>
+
+    <div id="productDisplay"></div>
+
+    <script>
+        let prices = [10, 85, 25, 120, 45, 90, 5];
+        const display = document.getElementById('productDisplay');
+
+        
+        function renderList(arrayToRender) {
+            display.innerHTML = "";
+            arrayToRender.forEach((price) => {
+                display.innerHTML += `<p>$${price}</p>`;
+            });
+        }
+
+        
+        renderList(prices);
+
+        
+        function showAll() {
+            renderList(prices);
+        }
+
+        
+        function showCheap() {
+            let cheapPrices = prices.filter(price => price < 50);
+            renderList(cheapPrices);
+        }
+
+       
+        function showExpensive() {
+            let expensivePrices = prices.filter(price => price > 50);
+            renderList(expensivePrices);
+        }
+    </script>
+</body>
+</html>

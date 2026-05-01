@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>My Favorite Movies</h2>
+<input type="text" id="movieInput" placeholder="Add a movie...">
+<button onclick="addMovie()">Add</button>
+<ul id="movieList">
+
+</ul>
+<script>
+
+let movies = ["The Matrix", "Inception"];
+const listElement = document.getElementById('movieList');
+
+function renderMovies() {
+
+listElement.innerHTML = "";
+
+movies.forEach((movie) => {
+listElement.innerHTML += "<li>" + movie + "</li>";
+});
+}
+
+renderMovies();
+
+function addMovie() {
+    const movieName = document.getElementById('movieInput').value
+    movies.push(movieName);
+    renderMovies();
+    document.getElementById('movieInput').value = " julie";
+
+
+
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.fizz { color: blue; font-weight: bold; }
+.buzz { color: green; font-weight: bold; }
+.fizzbuzz { color: red; font-size: 20px; font-weight: bold; }
+</style>
+</head>
+
+<body>
+<h2>The FizzBuzz List</h2>
+<ul id="numberList"></ul>
+
+<script>
+const list = document.getElementById('numberList');
+
+// Loop from 1 to 50
+for (let i = 1; i <=50; i++) {
+
+    if (i % 3 === 0 && i % 5 === 0) {
+        list.innerHTML += '<li class="fizzbuzz">FizzBuzz!</li>';
+    } else if (i % 3 === 0) {
+        list.innerHTML += '<li class="fizz">Fizz</li>';
+    } else if (i % 5 === 0) {
+        list.innerHTML += '<li class="buzz">Buzz</li>';
+    } else {
+        list.innerHTML += `<li>${i}</li>`;
+    }
+
+}
+</script>
+
+</body>
+</html>
